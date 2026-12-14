@@ -1,0 +1,6 @@
+opencv-python
+numpy
+pandas
+openpyxl
+streamlit>=1.49
+plotly
